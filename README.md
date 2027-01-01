@@ -6,7 +6,7 @@ with seeded sessions, organizations, projects and tasks. This companion
 provides runnable labs, templates and independent acceptance checks.
 
 Edition release tag: `v2.0` (reserved for final publication).
-Download after release: https://github.com/Vanguard-Ink/codex-engineering-companion/archive/refs/tags/v2.0.zip
+Download after release: https://github.com/Fieldwork-Editorial/codex-engineering-companion/archive/refs/tags/v2.0.zip
 
 ## Setup and reader route
 
@@ -16,7 +16,7 @@ SQLite compatibility package when the built-in module is unavailable.
 From the repository root (clone the tagged Git checkout after release):
 
 ```sh
-git clone --branch v2.0 https://github.com/Vanguard-Ink/codex-engineering-companion.git
+git clone --branch v2.0 https://github.com/Fieldwork-Editorial/codex-engineering-companion.git
 cd codex-engineering-companion
 npm ci
 npm run setup

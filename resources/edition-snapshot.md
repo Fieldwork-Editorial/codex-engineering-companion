@@ -1,6 +1,6 @@
 # Original upstream snapshot
 
-Upstream: https://github.com/Vanguard-Ink/codex-engineering-companion.git
+Upstream: https://github.com/Fieldwork-Editorial/codex-engineering-companion.git
 Default branch: main
 HEAD: 168ef282017008782e6f67b3a79ce68b42b14daf
 Tree: d0b76690bc27224c5094321e0b7b9114648c8bab
